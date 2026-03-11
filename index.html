@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="3D modeling software for architecture and design">
+    <meta name="keywords" content="SketchUp, download, free, 3d_modeling, software">
+    <meta name="robots" content="index, follow">
+    
+    <meta property="og:title" content="SketchUp - Download Full Version">
+    <meta property="og:description" content="3D modeling software for architecture and design">
+    <meta property="og:type" content="website">
+    
+    <title>SketchUp - Download Full Version</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        :root {
+            --primary: #2ecc71;
+            --primary-dark: #25a35a;
+            --bg-dark: #0a0a0a;
+            --bg-card: #141414;
+            --text: #ffffff;
+            --text-secondary: #a0a0a0;
+            --border: #2a2a2a;
+        }
+        
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: var(--bg-dark);
+            color: var(--text);
+            line-height: 1.6;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Hero Section */
+        .hero {
+            padding: 80px 0 60px;
+            text-align: center;
+            background: linear-gradient(180deg, rgba(46, 204, 113, 0.1) 0%, transparent 100%);
+        }
+        
+        .hero-badge {
+            display: inline-block;
+            padding: 6px 16px;
+            background: rgba(46, 204, 113, 0.2);
+            border: 1px solid var(--primary);
+            border-radius: 20px;
+            font-size: 14px;
+            color: var(--primary);
+            margin-bottom: 24px;
+        }
+        
+        .hero h1 {
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            font-weight: 700;
+            margin-bottom: 16px;
+            background: linear-gradient(135deg, var(--text) 0%, var(--primary) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .hero-subtitle {
+            font-size: 1.25rem;
+            color: var(--text-secondary);
+            max-width: 600px;
+            margin: 0 auto 40px;
+        }
+        
+        .download-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            padding: 16px 40px;
+            background: var(--primary);
+            color: white;
+            text-decoration: none;
+            border-radius: 12px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 24px rgba(46, 204, 113, 0.4);
+        }
+        
+        .download-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 32px rgba(46, 204, 113, 0.5);
+        }
+        
+        .download-btn svg {
+            width: 24px;
+            height: 24px;
+        }
+        
+        .hero-meta {
+            margin-top: 24px;
+            color: var(--text-secondary);
+            font-size: 14px;
+        }
+        
+        /* Screenshots */
+        .screenshots {
+            padding: 40px 0;
+            overflow-x: auto;
+        }
+        
+        .screenshots-wrapper {
+            display: flex;
+            gap: 20px;
+            padding: 20px 0;
+            scroll-snap-type: x mandatory;
+        }
+        
+        .screenshot {
+            flex-shrink: 0;
+            width: 80%;
+            max-width: 800px;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+            scroll-snap-align: center;
+        }
+        
+        .screenshot img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        
+        /* Features */
+        .features {
+            padding: 80px 0;
+        }
+        
+        .features h2 {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 48px;
+        }
+        
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 24px;
+        }
+        
+        .feature-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 32px;
+            transition: all 0.3s ease;
+        }
+        
+        .feature-card:hover {
+            border-color: var(--primary);
+            transform: translateY(-4px);
+        }
+        
+        .feature-icon {
+            width: 48px;
+            height: 48px;
+            background: rgba(46, 204, 113, 0.2);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 20px;
+            color: var(--primary);
+            font-size: 24px;
+        }
+        
+        .feature-card h3 {
+            font-size: 1.25rem;
+            margin-bottom: 12px;
+        }
+        
+        .feature-card p {
+            color: var(--text-secondary);
+            font-size: 15px;
+        }
+        
+        /* Requirements */
+        .requirements {
+            padding: 60px 0;
+            background: var(--bg-card);
+        }
+        
+        .requirements h2 {
+            text-align: center;
+            font-size: 1.75rem;
+            margin-bottom: 40px;
+        }
+        
+        .req-table {
+            max-width: 600px;
+            margin: 0 auto;
+            background: var(--bg-dark);
+            border-radius: 12px;
+            overflow: hidden;
+        }
+        
+        .req-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 16px 24px;
+            border-bottom: 1px solid var(--border);
+        }
+        
+        .req-row:last-child {
+            border-bottom: none;
+        }
+        
+        .req-label {
+            color: var(--text-secondary);
+        }
+        
+        .req-value {
+            font-weight: 500;
+        }
+        
+        /* CTA */
+        .cta {
+            padding: 80px 0;
+            text-align: center;
+        }
+        
+        .cta h2 {
+            font-size: 2.5rem;
+            margin-bottom: 24px;
+        }
+        
+        .cta p {
+            color: var(--text-secondary);
+            margin-bottom: 32px;
+            font-size: 1.1rem;
+        }
+        
+        /* Footer */
+        footer {
+            padding: 40px 0;
+            text-align: center;
+            color: var(--text-secondary);
+            font-size: 14px;
+            border-top: 1px solid var(--border);
+        }
+        
+        footer a {
+            color: var(--primary);
+            text-decoration: none;
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero {
+                padding: 60px 0 40px;
+            }
+            
+            .screenshot {
+                width: 90%;
+            }
+            
+            .features-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <span class="hero-badge">Version 2024</span>
+            <h1>SketchUp</h1>
+            <p class="hero-subtitle">Create stunning 3D content</p>
+            
+            <a href="https://google.com" class="download-btn" id="download-btn">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+                </svg>
+                Download Now
+            </a>
+            
+            <p class="hero-meta">Version 2024 | 500 MB | Windows 10/11 / macOS 10.15+</p>
+        </div>
+    </section>
+    
+    <!-- Screenshots -->
+    <section class="screenshots">
+        <div class="screenshots-wrapper">
+            
+            <div class="screenshot">
+                <img src="assets/screenshot-placeholder.png" alt="SketchUp Interface">
+            </div>
+        </div>
+    </section>
+    
+    <!-- Features -->
+    <section class="features">
+        <div class="container">
+            <h2>Key Features</h2>
+            <div class="features-grid">
+                
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3>Push/Pull modeling</h3>
+                    <p>Experience push/pull modeling with our professional tools.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📦</div>
+                    <h3>3D Warehouse</h3>
+                    <p>Experience 3d warehouse with our professional tools.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🚀</div>
+                    <h3>Extension Warehouse</h3>
+                    <p>Experience extension warehouse with our professional tools.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>LayOut documentation</h3>
+                    <p>Experience layout documentation with our professional tools.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔧</div>
+                    <h3>VR viewer</h3>
+                    <p>Experience vr viewer with our professional tools.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🎯</div>
+                    <h3>Web-based version</h3>
+                    <p>Experience web-based version with our professional tools.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Requirements -->
+    <section class="requirements">
+        <div class="container">
+            <h2>System Requirements</h2>
+            <div class="req-table">
+                
+                <div class="req-row">
+                    <span class="req-label">Operating System</span>
+                    <span class="req-value">Windows 10/11 / macOS 10.15+</span>
+                </div>
+                <div class="req-row">
+                    <span class="req-label">RAM</span>
+                    <span class="req-value">8 GB</span>
+                </div>
+                <div class="req-row">
+                    <span class="req-label">Disk Space</span>
+                    <span class="req-value">500 MB</span>
+                </div>
+                <div class="req-row">
+                    <span class="req-label">Internet</span>
+                    <span class="req-value">Required for activation</span>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- CTA -->
+    <section class="cta">
+        <div class="container">
+            <h2>Get SketchUp Today</h2>
+            <p>Download the full version and unlock all features.</p>
+            <a href="https://google.com" class="download-btn">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+                </svg>
+                Download SketchUp
+            </a>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 | For educational purposes only</p>
+        </div>
+    </footer>
+    
+    <script>
+        // Track download clicks
+        document.querySelectorAll('.download-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                if (typeof gtag !== 'undefined') {
+                    gtag('event', 'download_click', {
+                        'software': 'SketchUp',
+                        'version': '2024'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>

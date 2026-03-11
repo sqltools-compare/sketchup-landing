@@ -1,0 +1,7 @@
+/* Custom styles can be added here */
+.custom-banner {
+    background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+    padding: 40px;
+    border-radius: 12px;
+    text-align: center;
+}
